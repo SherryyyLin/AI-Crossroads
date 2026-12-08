@@ -1,0 +1,832 @@
+{
+ "version": 5,
+ "hints": {
+  "C01": {
+   "questions": [
+    "What information did the AI use to decide?",
+    "Who should make the final call on money?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Administrators",
+     "text": "sorts budget data fast and evenly"
+    },
+    {
+     "stance": "negative",
+     "role": "Small departments",
+     "text": "their value is hard to count"
+    },
+    {
+     "stance": "negative",
+     "role": "Students",
+     "text": "budget cuts mean fewer classes"
+    }
+   ]
+  },
+  "C02": {
+   "questions": [
+    "How could this hurt the teacher and the class?",
+    "How can people tell if a post really came from the teacher?"
+   ],
+   "perspectives": [
+    {
+     "stance": "negative",
+     "role": "Teachers",
+     "text": "people may stop trusting them"
+    },
+    {
+     "stance": "negative",
+     "role": "Classmates",
+     "text": "hard to tell real posts from fake ones"
+    },
+    {
+     "stance": "neutral",
+     "role": "Schools",
+     "text": "clear rules and an easy way to report"
+    }
+   ]
+  },
+  "C03": {
+   "questions": [
+    "Who is responsible for what the AI wrote?",
+    "When does making writing sound better turn into misleading people?"
+   ],
+   "perspectives": [
+    {
+     "stance": "negative",
+     "role": "Donors",
+     "text": "they gave money based on false claims"
+    },
+    {
+     "stance": "neutral",
+     "role": "Teachers",
+     "text": "the author still checks every claim"
+    },
+    {
+     "stance": "negative",
+     "role": "Schools",
+     "text": "one bad proposal hurts the school’s name"
+    }
+   ]
+  },
+  "C04": {
+   "questions": [
+    "What personal data does the app need to plan your week?",
+    "What happens to your own planning skills over time?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "clear priorities and less stress"
+    },
+    {
+     "stance": "positive",
+     "role": "Advisors",
+     "text": "less burnout, healthier students"
+    },
+    {
+     "stance": "negative",
+     "role": "Teachers",
+     "text": "planning your own time is a skill too"
+    }
+   ]
+  },
+  "C05": {
+   "questions": [
+    "Can AI be trusted to check citations?",
+    "AI can “hallucinate” and make up sources that look real. How would you catch a fake source?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "fewer citation mistakes"
+    },
+    {
+     "stance": "negative",
+     "role": "Teachers",
+     "text": "AI can hallucinate sources, so check the real ones"
+    }
+   ]
+  },
+  "C06": {
+   "questions": [
+    "What might get lost in translation, like tone or cultural meaning?",
+    "How could a student check if the translation is right?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "International students",
+     "text": "easier to keep up with readings"
+    },
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "more students can read other languages"
+    },
+    {
+     "stance": "negative",
+     "role": "Language teachers",
+     "text": "cultural meaning can get lost"
+    }
+   ]
+  },
+  "C07": {
+   "questions": [
+    "Why might AI give old or wrong information?",
+    "What should a teacher check before using AI slides?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "saves hours of work"
+    },
+    {
+     "stance": "negative",
+     "role": "Students",
+     "text": "wrong slides mean learning wrong facts"
+    },
+    {
+     "stance": "neutral",
+     "role": "Departments",
+     "text": "still check the facts"
+    }
+   ]
+  },
+  "C08": {
+   "questions": [
+    "Why is using AI on this exam cheating?",
+    "How can teachers make the AI rules clear for each class?"
+   ],
+   "perspectives": [
+    {
+     "stance": "negative",
+     "role": "Teachers",
+     "text": "exams show what you know yourself"
+    },
+    {
+     "stance": "negative",
+     "role": "Classmates",
+     "text": "unfair to people who studied"
+    },
+    {
+     "stance": "neutral",
+     "role": "Students",
+     "text": "AI rules change from class to class"
+    }
+   ]
+  },
+  "C09": {
+   "questions": [
+    "What does “more accurate” feedback mean here?",
+    "Would you still be honest if you knew AI was reading your answers?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Departments",
+     "text": "finds common problems in many answers"
+    },
+    {
+     "stance": "negative",
+     "role": "Students",
+     "text": "worry their answers can be traced back"
+    },
+    {
+     "stance": "neutral",
+     "role": "Teachers",
+     "text": "someone still reads the real comments"
+    }
+   ]
+  },
+  "C10": {
+   "questions": [
+    "Who is responsible when shared notes have wrong facts?",
+    "How can you check AI notes before you share them?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "The student who shared",
+     "text": "wanted to help classmates"
+    },
+    {
+     "stance": "negative",
+     "role": "Classmates",
+     "text": "trusted the notes and got answers wrong"
+    },
+    {
+     "stance": "neutral",
+     "role": "Teachers",
+     "text": "check notes against the textbook"
+    }
+   ]
+  },
+  "C11": {
+   "questions": [
+    "How does this affect trust in the paper and the author?",
+    "What should researchers do when they use AI to write?"
+   ],
+   "perspectives": [
+    {
+     "stance": "negative",
+     "role": "Readers",
+     "text": "fake references mislead other people"
+    },
+    {
+     "stance": "negative",
+     "role": "Other researchers",
+     "text": "hurts trust in the whole field"
+    },
+    {
+     "stance": "neutral",
+     "role": "Researchers",
+     "text": "check every reference and share how AI was used"
+    }
+   ]
+  },
+  "C12": {
+   "questions": [
+    "Who decides what counts as inclusive language?",
+    "Could the tool flag some people’s way of speaking unfairly?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Student organizers",
+     "text": "catches words they missed"
+    },
+    {
+     "stance": "negative",
+     "role": "Students from minority groups",
+     "text": "everyday words may get flagged"
+    },
+    {
+     "stance": "neutral",
+     "role": "Teachers",
+     "text": "a helpful reminder, and people make the final call"
+    }
+   ]
+  },
+  "C13": {
+   "questions": [
+    "How can students tell if a source is real and good?",
+    "Does faster searching help students learn research skills?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "saves time for reading"
+    },
+    {
+     "stance": "negative",
+     "role": "Librarians",
+     "text": "judging sources yourself is a skill"
+    },
+    {
+     "stance": "neutral",
+     "role": "Teachers",
+     "text": "make sure each source really exists"
+    }
+   ]
+  },
+  "C14": {
+   "questions": [
+    "What decisions could go wrong because of fake survey answers?",
+    "Why might someone want to do this?"
+   ],
+   "perspectives": [
+    {
+     "stance": "negative",
+     "role": "School leaders",
+     "text": "plans built on false data"
+    },
+    {
+     "stance": "negative",
+     "role": "Alumni",
+     "text": "real opinions get lost"
+    },
+    {
+     "stance": "negative",
+     "role": "Researchers",
+     "text": "making up data is cheating"
+    }
+   ]
+  },
+  "C15": {
+   "questions": [
+    "How could employers and schools check if a document is real?"
+   ],
+   "perspectives": [
+    {
+     "stance": "negative",
+     "role": "Employers",
+     "text": "a fake transcript is fraud"
+    },
+    {
+     "stance": "negative",
+     "role": "Other job seekers",
+     "text": "unfair to honest applicants"
+    },
+    {
+     "stance": "neutral",
+     "role": "Schools",
+     "text": "transcripts that are easy to check"
+    }
+   ]
+  },
+  "C16": {
+   "questions": [
+    "How is practicing with AI different from practicing with a person?",
+    "Can every student use these tools?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "practice anytime and feel less nervous"
+    },
+    {
+     "stance": "positive",
+     "role": "Career advisors",
+     "text": "more students get ready"
+    },
+    {
+     "stance": "negative",
+     "role": "Students with less money",
+     "text": "paid tools work better"
+    }
+   ]
+  },
+  "C17": {
+   "questions": [
+    "Should students know the feedback came from AI?",
+    "What might AI miss that a teacher would notice?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "faster and more frequent feedback"
+    },
+    {
+     "stance": "negative",
+     "role": "Other students",
+     "text": "want their teacher’s own view"
+    },
+    {
+     "stance": "neutral",
+     "role": "Teachers",
+     "text": "AI handles small fixes, teachers give bigger advice"
+    }
+   ]
+  },
+  "C18": {
+   "questions": [
+    "How can you tell if you really understand the idea?",
+    "What would you do if the AI explanation was wrong?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "explains in many ways until it clicks"
+    },
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "helps students who are shy to ask"
+    },
+    {
+     "stance": "negative",
+     "role": "Teaching assistants",
+     "text": "can sound sure and still be wrong"
+    }
+   ]
+  },
+  "M01": {
+   "questions": [
+    "Who does this help, and could anyone be left out?",
+    "How can the teacher make sure the new materials are still correct?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students with disabilities",
+     "text": "captions help them follow the lecture"
+    },
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "hard to make materials for every need alone"
+    },
+    {
+     "stance": "negative",
+     "role": "Accessibility offices",
+     "text": "auto captions need a human check"
+    }
+   ]
+  },
+  "M02": {
+   "questions": [
+    "Do the cases show people fairly?",
+    "Should the class know the cases were made by AI?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "lots of different examples, fast"
+    },
+    {
+     "stance": "negative",
+     "role": "Students",
+     "text": "some cases show stereotypes"
+    },
+    {
+     "stance": "neutral",
+     "role": "Other students",
+     "text": "say when a case is made up"
+    }
+   ]
+  },
+  "M03": {
+   "questions": [
+    "Is checking your work with AI the same as getting the answer from AI?",
+    "What if the AI says a right answer is wrong?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "like a study buddy that finds mistakes"
+    },
+    {
+     "stance": "negative",
+     "role": "Teachers",
+     "text": "students may stop checking their own work"
+    },
+    {
+     "stance": "negative",
+     "role": "Other students",
+     "text": "AI can get math wrong and still sound sure"
+    }
+   ]
+  },
+  "M04": {
+   "questions": [
+    "Is a translated assignment still your own work?",
+    "Does it matter if it is a language class?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "International students",
+     "text": "the ideas are theirs, they just need help with English"
+    },
+    {
+     "stance": "negative",
+     "role": "Language teachers",
+     "text": "the language itself is what gets graded"
+    },
+    {
+     "stance": "neutral",
+     "role": "Teachers",
+     "text": "depends on the class goals and telling the teacher"
+    }
+   ]
+  },
+  "M05": {
+   "questions": [
+    "What could an AI summary leave out or get wrong?",
+    "Is reading a summary the same as learning the material?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "helps them focus when time is short"
+    },
+    {
+     "stance": "negative",
+     "role": "Teachers",
+     "text": "summaries skip details that exams ask about"
+    },
+    {
+     "stance": "neutral",
+     "role": "Other students",
+     "text": "go back to the book when unsure"
+    }
+   ]
+  },
+  "M06": {
+   "questions": [
+    "Who checks if the translation is right?",
+    "Does this make the class more welcoming?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "International students",
+     "text": "easier to understand in their first language"
+    },
+    {
+     "stance": "negative",
+     "role": "Teachers in the field",
+     "text": "one wrong term teaches a wrong idea"
+    },
+    {
+     "stance": "neutral",
+     "role": "Schools",
+     "text": "have a bilingual person check it"
+    }
+   ]
+  },
+  "M07": {
+   "questions": [
+    "Is AI grading fair to every student?",
+    "Should students be told, and can they ask for a second look?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "faster grading for many essays"
+    },
+    {
+     "stance": "negative",
+     "role": "Students",
+     "text": "want a real person to read their work"
+    },
+    {
+     "stance": "negative",
+     "role": "Non-native English speakers",
+     "text": "AI may judge grammar more than ideas"
+    }
+   ]
+  },
+  "M08": {
+   "questions": [
+    "How accurate is AI at catching plagiarism?",
+    "What should happen if AI flags a student by mistake?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "finds copied work faster"
+    },
+    {
+     "stance": "negative",
+     "role": "Non-native English speakers",
+     "text": "their writing gets flagged by mistake more often"
+    },
+    {
+     "stance": "neutral",
+     "role": "Academic integrity offices",
+     "text": "a flag is a starting point, and a person checks"
+    }
+   ]
+  },
+  "M09": {
+   "questions": [
+    "Can a letter written with AI still be personal and honest?",
+    "Is it okay to give AI a student’s personal information?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "a quick first draft"
+    },
+    {
+     "stance": "negative",
+     "role": "Students",
+     "text": "want a letter that shows who they are"
+    },
+    {
+     "stance": "negative",
+     "role": "Admissions committees",
+     "text": "letters that sound the same are hard to judge"
+    }
+   ]
+  },
+  "M10": {
+   "questions": [
+    "What kinds of studies might the tool miss?",
+    "Should researchers say they used AI to search?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Researchers",
+     "text": "a quick big picture of a topic"
+    },
+    {
+     "stance": "negative",
+     "role": "Researchers",
+     "text": "may mostly show popular English papers"
+    },
+    {
+     "stance": "negative",
+     "role": "Reviewers",
+     "text": "lots of very similar papers"
+    },
+    {
+     "stance": "negative",
+     "role": "",
+     "text": "data contamination: fake or low-quality papers can mix in"
+    }
+   ]
+  },
+  "M11": {
+   "questions": [
+    "Where does the interview audio go, and did people agree to that?",
+    "How could transcription mistakes change the results?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Researchers",
+     "text": "transcripts ready much faster"
+    },
+    {
+     "stance": "negative",
+     "role": "Interviewees",
+     "text": "private stories need to stay safe"
+    },
+    {
+     "stance": "neutral",
+     "role": "Ethics boards",
+     "text": "tell people which tools handle their recordings"
+    }
+   ]
+  },
+  "M12": {
+   "questions": [
+    "What student data is collected, and do students know?",
+    "Could the patterns be wrong or unfair?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "see where students get stuck"
+    },
+    {
+     "stance": "negative",
+     "role": "Students",
+     "text": "uneasy about being tracked"
+    },
+    {
+     "stance": "neutral",
+     "role": "Education researchers",
+     "text": "talk with students about what the data means"
+    }
+   ]
+  },
+  "M13": {
+   "questions": [
+    "What can AI tell about good teaching?",
+    "Is it fair to judge someone with data they did not agree to share?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "their opinions get heard"
+    },
+    {
+     "stance": "negative",
+     "role": "Teachers",
+     "text": "numbers can’t show how they support students"
+    },
+    {
+     "stance": "neutral",
+     "role": "Administrators",
+     "text": "extra care if jobs are affected"
+    }
+   ]
+  },
+  "M14": {
+   "questions": [
+    "When does AI tutoring help you learn?",
+    "Who gets to use good AI tutors?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "help late at night"
+    },
+    {
+     "stance": "negative",
+     "role": "Teachers",
+     "text": "just getting answers means less learning"
+    },
+    {
+     "stance": "positive",
+     "role": "First-generation students",
+     "text": "help no one at home can give"
+    }
+   ]
+  },
+  "M15": {
+   "questions": [
+    "What alumni data is the school using?",
+    "What if the AI sends a wrong or awkward message?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Alumni offices",
+     "text": "a small team can stay in touch"
+    },
+    {
+     "stance": "negative",
+     "role": "Alumni",
+     "text": "too many emails that don’t fit them"
+    },
+    {
+     "stance": "neutral",
+     "role": "Schools",
+     "text": "a person checks messages first"
+    }
+   ]
+  },
+  "M16": {
+   "questions": [
+    "What parts of mentoring can AI help with?",
+    "Should the student know AI is being used?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Teachers",
+     "text": "AI keeps notes, so they can focus on talking"
+    },
+    {
+     "stance": "negative",
+     "role": "Students",
+     "text": "personal things should stay private"
+    },
+    {
+     "stance": "neutral",
+     "role": "Mentors",
+     "text": "trust is the heart of mentoring"
+    }
+   ]
+  },
+  "M17": {
+   "questions": [
+    "What does “not engaged” look like, and how can AI tell?",
+    "Would it feel better if AI only looked at the whole class?"
+   ],
+   "perspectives": [
+    {
+     "stance": "negative",
+     "role": "Students",
+     "text": "being watched can feel stressful"
+    },
+    {
+     "stance": "positive",
+     "role": "Parents",
+     "text": "want to know if kids pay attention"
+    },
+    {
+     "stance": "neutral",
+     "role": "Past players",
+     "text": "looking at the whole class protects privacy"
+    }
+   ]
+  },
+  "M18": {
+   "questions": [
+    "Could the matches be unfair to some students?",
+    "Should students see why they got each match?"
+   ],
+   "perspectives": [
+    {
+     "stance": "positive",
+     "role": "Students",
+     "text": "finds jobs they never thought of"
+    },
+    {
+     "stance": "negative",
+     "role": "Other students",
+     "text": "keeps showing the same kinds of jobs"
+    },
+    {
+     "stance": "neutral",
+     "role": "Career centers",
+     "text": "talks with an advisor still matter"
+    }
+   ]
+  }
+ }
+}
